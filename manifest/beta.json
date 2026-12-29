@@ -1,0 +1,13 @@
+{
+  "channel": "beta",
+  "versionName": "be-0.01.1",
+  "versionCode": 1,
+  "releaseDate": "2026-12-29",
+  "assetName": "heaven-be-0.01.1.hpk",
+  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/be-0.01.1/heaven-be-0.01.1.hpk",
+  "plainSha256": "17749ea749f4d43cda6ecb8e95a9faaa18e2575013fb3e6d61f96295ede877f9",
+  "cipherSha256": "5e246c358285a086ba38b0e272d4958e061ead1b40ecad16e0a1a7e3c4e42ce9",
+  "sizeBytes": 19341793,
+  "encrypted": true,
+  "notes": "首个 v1 原生测试版\n首页/分类/书架/阅读器全链路与离线导出\n双轨网页 Cookie 登录与 AES-256-GCM 加密更新通道"
+}
