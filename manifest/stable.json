@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "versionName": "re-0.01.0",
+  "versionCode": 0,
+  "releaseDate": "2026-12-29",
+  "assetName": "heaven-re-0.01.0.hpk",
+  "downloadUrl": "",
+  "plainSha256": "",
+  "cipherSha256": "",
+  "sizeBytes": 0,
+  "encrypted": true,
+  "notes": "正式版占位清单（v1 正式版尚未首发）\n当前请切换至测试版通道获取 be-0.01.1"
+}
