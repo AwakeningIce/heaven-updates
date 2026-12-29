@@ -1,13 +1,13 @@
 {
   "channel": "beta",
-  "versionName": "be-0.01.1",
-  "versionCode": 1,
-  "releaseDate": "2026-12-29",
-  "assetName": "heaven-be-0.01.1.hpk",
-  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/be-0.01.1/heaven-be-0.01.1.hpk",
-  "plainSha256": "17749ea749f4d43cda6ecb8e95a9faaa18e2575013fb3e6d61f96295ede877f9",
-  "cipherSha256": "5e246c358285a086ba38b0e272d4958e061ead1b40ecad16e0a1a7e3c4e42ce9",
-  "sizeBytes": 19341793,
+  "versionName": "re-0.01.0",
+  "versionCode": 2,
+  "releaseDate": "2026-12-30",
+  "assetName": "heaven-re-0.01.0.hpk",
+  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/re-0.01.0/heaven-re-0.01.0.hpk",
+  "plainSha256": "9ddb128a9bbcac4ded5999f196c3d61bedc2fd97a222df1ce1ccc88be0ab1287",
+  "cipherSha256": "0fef0877c9272ebb40b5e4bfe573046a84fb4122c59aad70fd25dd24609a6ac8",
+  "sizeBytes": 2111015,
   "encrypted": true,
-  "notes": "首个 v1 原生测试版\n首页/分类/书架/阅读器全链路与离线导出\n双轨网页 Cookie 登录与 AES-256-GCM 加密更新通道"
+  "notes": "v1 首个正式发行版（R8 全模式深度压缩，包体积 19.36 MB 降至 2.01 MB）\n全面优化冷启动速度并消除启动大图标，首页与分类切回免重载\n重构阅读器章节目录与页码检测机制，支持正倒序切换与触底精准定位\n新增多镜像站点并发测速更新与冷启动静默更新提示，按模板重做关于页"
 }
