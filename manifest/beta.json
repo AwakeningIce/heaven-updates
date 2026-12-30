@@ -1,13 +1,13 @@
 {
   "channel": "beta",
-  "versionName": "re-0.01.0",
-  "versionCode": 2,
+  "versionName": "be-0.01.3",
+  "versionCode": 3,
   "releaseDate": "2026-12-30",
-  "assetName": "heaven-re-0.01.0.hpk",
-  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/re-0.01.0/heaven-re-0.01.0.hpk",
-  "plainSha256": "9ddb128a9bbcac4ded5999f196c3d61bedc2fd97a222df1ce1ccc88be0ab1287",
-  "cipherSha256": "0fef0877c9272ebb40b5e4bfe573046a84fb4122c59aad70fd25dd24609a6ac8",
-  "sizeBytes": 2111015,
+  "assetName": "heaven-be-0.01.3.hpk",
+  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/be-0.01.3/heaven-be-0.01.3.hpk",
+  "plainSha256": "cb2a8efc3bbf15728b0873bf0862d9d447f23cc7b5094e6b3f8236d9f79e98d1",
+  "cipherSha256": "f7b2211ba09125e0e5ea6fa0f92891bdbdde81fe83a2a1c71823bcd9b1085a56",
+  "sizeBytes": 2165919,
   "encrypted": true,
-  "notes": "v1 首个正式发行版（R8 全模式深度压缩，包体积 19.36 MB 降至 2.01 MB）\n全面优化冷启动速度并消除启动大图标，首页与分类切回免重载\n重构阅读器章节目录与页码检测机制，支持正倒序切换与触底精准定位\n新增多镜像站点并发测速更新与冷启动静默更新提示，按模板重做关于页"
+  "notes": "修复登录态 AVS 锁定机制，解决云端收藏无法正常加载问题（兼容旧版登录缓存）\n修复 R8 全模式裁剪 WorkDatabase_Impl 导致点击下载闪退的问题\n固定首页横向专区卡片文字高度，视觉整齐划一\n「我的」页面搜索框与下方卡片像素级等宽对齐，清理图片缓存新增确认弹窗\n阅读器深度优化：内存 LRU 位图缓存零闪黑、JPG RGB_565 降功耗、条漫 120Hz 手势直通、末尾下一话衔接卡、独立屏幕亮度与整分钟省电时钟"
 }
