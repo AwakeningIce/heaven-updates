@@ -1,13 +1,13 @@
 {
   "channel": "beta",
-  "versionName": "be-0.01.3",
-  "versionCode": 3,
+  "versionName": "be-0.01.4",
+  "versionCode": 4,
   "releaseDate": "2026-12-30",
-  "assetName": "heaven-be-0.01.3.hpk",
-  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/be-0.01.3/heaven-be-0.01.3.hpk",
-  "plainSha256": "cb2a8efc3bbf15728b0873bf0862d9d447f23cc7b5094e6b3f8236d9f79e98d1",
-  "cipherSha256": "f7b2211ba09125e0e5ea6fa0f92891bdbdde81fe83a2a1c71823bcd9b1085a56",
-  "sizeBytes": 2165919,
+  "assetName": "heaven-be-0.01.4.hpk",
+  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/be-0.01.4/heaven-be-0.01.4.hpk",
+  "plainSha256": "93226ba8b926b3af2add5564fe28bef7d24dacbe2caebaaa9efaa9b3e20a6827",
+  "cipherSha256": "78fcfb84351ddbcd41e73c3cfb831d45343615ee4eaea83403de74b93831ecdb",
+  "sizeBytes": 2204807,
   "encrypted": true,
-  "notes": "修复登录态 AVS 锁定机制，解决云端收藏无法正常加载问题（兼容旧版登录缓存）\n修复 R8 全模式裁剪 WorkDatabase_Impl 导致点击下载闪退的问题\n固定首页横向专区卡片文字高度，视觉整齐划一\n「我的」页面搜索框与下方卡片像素级等宽对齐，清理图片缓存新增确认弹窗\n阅读器深度优化：内存 LRU 位图缓存零闪黑、JPG RGB_565 降功耗、条漫 120Hz 手势直通、末尾下一话衔接卡、独立屏幕亮度与整分钟省电时钟"
+  "notes": "更新下载升级为白到蓝波浪流动覆盖进度按钮（含裁切反色文字）\n漫画详情与阅读器接入 NexioUI 原生 MorphTransition「从哪来到哪去」展开与退回动画\n彻底修复旧缓存游客 AVS 覆盖登录态导致的收藏无法显示问题，并补充 R8 序列化保活\n修复移动端 /daily 二维日历矩阵解析，解决签到显示成功但天数仍为 0 的问题"
 }
