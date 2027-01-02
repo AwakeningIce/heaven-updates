@@ -1,13 +1,13 @@
 {
   "channel": "stable",
-  "versionName": "re-0.02.0",
-  "versionCode": 8,
-  "releaseDate": "2026-12-30",
-  "assetName": "heaven-re-0.02.0.hpk",
-  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/re-0.02.0/heaven-re-0.02.0.hpk",
-  "plainSha256": "0d8441b9070553b680d78a942d57f142ab8bd78746a0c7595eb334ab4d97f1df",
-  "cipherSha256": "93eda55ab3c9fa7a971612b559e704e72f46edfe00a7b22786f1c1bead8bf7bc",
-  "sizeBytes": 2505563,
+  "versionName": "re-0.02.1",
+  "versionCode": 11,
+  "releaseDate": "2027-01-02",
+  "assetName": "heaven-re-0.02.1.hpk",
+  "downloadUrl": "https://github.com/AwakeningIce/heaven-updates/releases/download/re-0.02.1/heaven-re-0.02.1.hpk",
+  "plainSha256": "46fed9469d50e076cef8b67e19eca28f4e1c072a7c2cf300e8d8dcbbcf5097ff",
+  "cipherSha256": "53bdfdc0a63b89e1d9639669f7dc708571a58af4b9a23adb3b3afe62739d5a5c",
+  "sizeBytes": 2511351,
   "encrypted": true,
-  "notes": "V2 正式发行版：新增离线本地阅读器（PDF/CBZ/ZIP/TXT）与完整模式「伪装模式」开关\n新增四重手打免责存证与 1→1 链式邀请码设备永久绑定\n关于页新增微信捐赠支持入口与二维码保存\n优化伪装态转场退出手势、底栏实心图标与 PDF 进度条拖动体验"
+  "notes": "重构统一有序叠加栈，彻底修复详情页点标签进搜索后再点新漫画打不开与返回错位问题，完整保留原生二级页转场动画\n新增本地硬件加密凭据主动保活与失效无感自动续登，解决几天未用掉登录、收藏空白问题\n严格校验每日签到与鉴权接口响应，杜绝假提示签到成功且天数不涨"
 }
